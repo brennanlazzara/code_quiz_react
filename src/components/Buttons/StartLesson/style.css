@@ -1,5 +1,5 @@
 .container {
-    height: 200px;
+    height: 100px;
     position: relative;
 }
 
@@ -15,8 +15,11 @@
 
 .button {
     border-radius: 15px;
+    background-color: #333333;
+    border: ridge;
 }
 
 .button h3 {
     color: red;
+    padding: 5px;
 }
