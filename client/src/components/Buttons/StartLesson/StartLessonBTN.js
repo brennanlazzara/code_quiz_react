@@ -8,7 +8,7 @@ const StartLessonBTN = () => {
         <button className='button'>
           <a href='/Lesson'>
             {' '}
-            <h3> Start The Lesson</h3>
+            <h3> Start Lesson</h3>
           </a>
         </button>
       </div>
